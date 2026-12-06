@@ -1,0 +1,790 @@
+{
+  "schema": "webos-glb-catalog/1",
+  "dataset": "https://huggingface.co/datasets/codepawl/open-robots-glb",
+  "revision": "89daf169ecc8ccefdc22c2bb44b78a7e37ae9bc9",
+  "tier": "web",
+  "count": 30,
+  "totalBytes": 88031108,
+  "assets": [
+    {
+      "id": "anymal_d",
+      "title": "ANYbotics ANYmal D",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2023, ANYbotics AG.",
+      "triangles": 18075,
+      "dimensions_m": [
+        0.68,
+        0.913,
+        1.013
+      ],
+      "dof": 14,
+      "repo": "anymal_d_simple_description",
+      "urdf": "urdf/anymal.urdf",
+      "path": "robots/codepawl-open-robots/anymal_d/anymal_d.glb",
+      "upstreamPath": "objects/anymal_d/anymal_d.glb",
+      "bytes": 411684,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "1f7d633ec52e8045c44966c02de7ac9787f196c86383ce119742bf3f0d1fc302",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/anymal_d.txt"
+    },
+    {
+      "id": "bambot_v0",
+      "title": "Bambot v0",
+      "kind": "humanoid",
+      "license": "Apache-2.0",
+      "authors": "Tim Qian",
+      "triangles": 607458,
+      "dimensions_m": [
+        0.488,
+        0.924,
+        0.555
+      ],
+      "dof": 15,
+      "repo": "bambot",
+      "urdf": "website/public/URDFs/bambot_v0.urdf",
+      "path": "robots/codepawl-open-robots/bambot_v0/bambot_v0.glb",
+      "upstreamPath": "objects/bambot_v0/bambot_v0.glb",
+      "bytes": 4961076,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "d80fe6a7e3687e3df259b9fb7919ef298e155182f710b414f67560e79bec06e3",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/bambot_v0.txt"
+    },
+    {
+      "id": "bxi_elf2",
+      "title": "BXI Elf2",
+      "kind": "humanoid",
+      "license": "Apache-2.0",
+      "authors": "BXI Robotics",
+      "triangles": 326526,
+      "dimensions_m": [
+        0.504,
+        1.418,
+        0.252
+      ],
+      "dof": 25,
+      "repo": "bxi_robot_models",
+      "urdf": "elf2_dof25/urdf/elf2_dof25.urdf",
+      "path": "robots/codepawl-open-robots/bxi_elf2/bxi_elf2.glb",
+      "upstreamPath": "objects/bxi_elf2/bxi_elf2.glb",
+      "bytes": 7109064,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "faacfaf1fa78f5e2188f309b8fe4f340b5175a1570975170ffcf5de2bc0cb8d2",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/bxi_elf2.txt"
+    },
+    {
+      "id": "ergocub_sn003",
+      "title": "IIT ergoCub",
+      "kind": "humanoid",
+      "license": "BSD-3-Clause",
+      "authors": "2022, iCub Tech",
+      "triangles": 46906,
+      "dimensions_m": [
+        0.604,
+        1.485,
+        0.341
+      ],
+      "dof": 57,
+      "repo": "ergocub-software",
+      "urdf": "urdf/ergoCub/robots/ergoCubSN003/model.urdf",
+      "path": "robots/codepawl-open-robots/ergocub_sn003/ergocub_sn003.glb",
+      "upstreamPath": "objects/ergocub_sn003/ergocub_sn003.glb",
+      "bytes": 1347076,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "bfacd778c9e346a5fd9fcea605a5c22c87eea0dc7f212ac4fe52bfe543a05f17",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/ergocub_sn003.txt"
+    },
+    {
+      "id": "eve_r3",
+      "title": "1X EVE R3",
+      "kind": "humanoid",
+      "license": "Apache-2.0",
+      "authors": "1X / Halodi",
+      "triangles": 65366,
+      "dimensions_m": [
+        0.61,
+        1.827,
+        0.632
+      ],
+      "dof": 23,
+      "repo": "halodi-robot-models",
+      "urdf": "eve_r3_description/urdf/eve_r3.urdf",
+      "path": "robots/codepawl-open-robots/eve_r3/eve_r3.glb",
+      "upstreamPath": "objects/eve_r3/eve_r3.glb",
+      "bytes": 872528,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "29ed614f117fb4f862eda4475908f92c483df6b470d93c16b2d3af450f263420",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/eve_r3.txt"
+    },
+    {
+      "id": "galaxea_r1_pro",
+      "title": "Galaxea R1 Pro",
+      "kind": "mobile manipulator",
+      "license": "Apache-2.0",
+      "authors": "2025 Galaxea",
+      "triangles": 143147,
+      "dimensions_m": [
+        0.675,
+        1.696,
+        0.636
+      ],
+      "dof": 28,
+      "repo": "GalaxeaManipSim",
+      "urdf": "galaxea_sim/assets/r1_pro/new_robot.urdf",
+      "path": "robots/codepawl-open-robots/galaxea_r1_pro/galaxea_r1_pro.glb",
+      "upstreamPath": "objects/galaxea_r1_pro/galaxea_r1_pro.glb",
+      "bytes": 2955548,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "1cf3b682d9f5075f1479d0887b519defc6713146ea9afcdd792e606065cce1aa",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/galaxea_r1_pro.txt"
+    },
+    {
+      "id": "i2rt_big_yam",
+      "title": "i2rt Big YAM",
+      "kind": "arm",
+      "license": "MIT",
+      "authors": "I2RT Robotics",
+      "triangles": 138051,
+      "dimensions_m": [
+        0.12,
+        0.296,
+        0.667
+      ],
+      "dof": 8,
+      "repo": "i2rt",
+      "urdf": "i2rt/robot_models/arm/big_yam/v1/big_yam.urdf",
+      "path": "robots/codepawl-open-robots/i2rt_big_yam/i2rt_big_yam.glb",
+      "upstreamPath": "objects/i2rt_big_yam/i2rt_big_yam.glb",
+      "bytes": 1321436,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "05a7c54fe99238ee722ba2af62ab6e46d0422d9fa317e13b527001757b88ff11",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/i2rt_big_yam.txt"
+    },
+    {
+      "id": "i2rt_yam_pro",
+      "title": "i2rt YAM Pro",
+      "kind": "arm",
+      "license": "MIT",
+      "authors": "I2RT Robotics",
+      "triangles": 149637,
+      "dimensions_m": [
+        0.2,
+        0.272,
+        0.533
+      ],
+      "dof": 8,
+      "repo": "i2rt",
+      "urdf": "i2rt/robot_models/arm/yam_pro/v1/yam_pro.urdf",
+      "path": "robots/codepawl-open-robots/i2rt_yam_pro/i2rt_yam_pro.glb",
+      "upstreamPath": "objects/i2rt_yam_pro/i2rt_yam_pro.glb",
+      "bytes": 1427668,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "7146592c107098b5362e50535f4f3d9dddc35feeb08183fff64e57e7575d85d5",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/i2rt_yam_pro.txt"
+    },
+    {
+      "id": "i2rt_yam_ultra_v2",
+      "title": "i2rt YAM Ultra v2",
+      "kind": "arm",
+      "license": "MIT",
+      "authors": "I2RT Robotics",
+      "triangles": 149651,
+      "dimensions_m": [
+        0.2,
+        0.277,
+        0.536
+      ],
+      "dof": 8,
+      "repo": "i2rt",
+      "urdf": "i2rt/robot_models/arm/yam_ultra/v2/yam_ultra.urdf",
+      "path": "robots/codepawl-open-robots/i2rt_yam_ultra_v2/i2rt_yam_ultra_v2.glb",
+      "upstreamPath": "objects/i2rt_yam_ultra_v2/i2rt_yam_ultra_v2.glb",
+      "bytes": 1297268,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "82a06f9c9f51949c18762c631cbe10278ee450a1d90824ace78bed589d37135b",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/i2rt_yam_ultra_v2.txt"
+    },
+    {
+      "id": "limx_dach_tron2b",
+      "title": "LimX TRON 2 (Dual-Arm Humanoid)",
+      "kind": "mobile manipulator",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 230899,
+      "dimensions_m": [
+        0.723,
+        1.642,
+        0.718
+      ],
+      "dof": 16,
+      "repo": "tron2-robot-description",
+      "urdf": "tron2b/DACH_TRON2B/urdf/robot.urdf",
+      "path": "robots/codepawl-open-robots/limx_dach_tron2b/limx_dach_tron2b.glb",
+      "upstreamPath": "objects/limx_dach_tron2b/limx_dach_tron2b.glb",
+      "bytes": 4710464,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "04bf5b6538230996575aa740f7d1fd5fd7ac1a8aa47047fc5475f19ce8bbef09",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_dach_tron2b.txt"
+    },
+    {
+      "id": "limx_luna",
+      "title": "LimX Luna",
+      "kind": "humanoid",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 268358,
+      "dimensions_m": [
+        0.479,
+        1.598,
+        0.271
+      ],
+      "dof": 27,
+      "repo": "luna-description",
+      "urdf": "HU_L04_description/urdf/HU_L04_01.urdf",
+      "path": "robots/codepawl-open-robots/limx_luna/limx_luna.glb",
+      "upstreamPath": "objects/limx_luna/limx_luna.glb",
+      "bytes": 5711636,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "8a0cdd2414f4d6361b7a4b2a62430bf60c550fdc2644b5eaba2927efa40268e5",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_luna.txt"
+    },
+    {
+      "id": "limx_oli",
+      "title": "LimX Oli",
+      "kind": "humanoid",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 171483,
+      "dimensions_m": [
+        0.53,
+        1.618,
+        0.299
+      ],
+      "dof": 53,
+      "repo": "humanoid-description",
+      "urdf": "HU_D04_description/urdf/HU_D04_01_with_hand.urdf",
+      "path": "robots/codepawl-open-robots/limx_oli/limx_oli.glb",
+      "upstreamPath": "objects/limx_oli/limx_oli.glb",
+      "bytes": 3950016,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "fc7a213f19c2a3db860af21ac605d9f1aec9458b7eeab24d46ff86d16a392f35",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_oli.txt"
+    },
+    {
+      "id": "limx_pf_tron1a",
+      "title": "LimX TRON 1 (Point-Foot)",
+      "kind": "biped",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 139528,
+      "dimensions_m": [
+        0.391,
+        0.828,
+        0.372
+      ],
+      "dof": 6,
+      "repo": "tron1-robot-description",
+      "urdf": "pointfoot/PF_TRON1A/urdf/robot.urdf",
+      "path": "robots/codepawl-open-robots/limx_pf_tron1a/limx_pf_tron1a.glb",
+      "upstreamPath": "objects/limx_pf_tron1a/limx_pf_tron1a.glb",
+      "bytes": 2850364,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "d077ac76be0a01646f6bf0383bd37fb4afc8068936a6029b4c0d0074873c73c3",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_pf_tron1a.txt"
+    },
+    {
+      "id": "limx_wf_tron1a",
+      "title": "LimX TRON 1 (Wheeled-Foot)",
+      "kind": "biped",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 139578,
+      "dimensions_m": [
+        0.391,
+        0.926,
+        0.372
+      ],
+      "dof": 8,
+      "repo": "tron1-robot-description",
+      "urdf": "pointfoot/WF_TRON1A/urdf/robot.urdf",
+      "path": "robots/codepawl-open-robots/limx_wf_tron1a/limx_wf_tron1a.glb",
+      "upstreamPath": "objects/limx_wf_tron1a/limx_wf_tron1a.glb",
+      "bytes": 2902488,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "b68baffdfd02e8df3f617c79f2a25daf7b229345f89d92d15d4b14ac6893fa5b",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_wf_tron1a.txt"
+    },
+    {
+      "id": "limx_wf_tron2a",
+      "title": "LimX TRON 2 (Wheeled-Foot)",
+      "kind": "biped",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 156279,
+      "dimensions_m": [
+        0.479,
+        1.015,
+        0.307
+      ],
+      "dof": 10,
+      "repo": "tron2-robot-description",
+      "urdf": "tron2a/WF_TRON2A/urdf/robot.urdf",
+      "path": "robots/codepawl-open-robots/limx_wf_tron2a/limx_wf_tron2a.glb",
+      "upstreamPath": "objects/limx_wf_tron2a/limx_wf_tron2a.glb",
+      "bytes": 3404996,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "3b68fe87ac7b4180f74eef04ffa1437241e947f3ee3233a3e44a4cbce6cd09f6",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_wf_tron2a.txt"
+    },
+    {
+      "id": "limx_wl_p311e",
+      "title": "LimX WL-P311E",
+      "kind": "quadruped",
+      "license": "Apache-2.0",
+      "authors": "LimX Dynamics",
+      "triangles": 140726,
+      "dimensions_m": [
+        0.513,
+        0.515,
+        1.154
+      ],
+      "dof": 16,
+      "repo": "tron1-robot-description",
+      "urdf": "wheellegged/WL_P311E/urdf/robot.urdf",
+      "path": "robots/codepawl-open-robots/limx_wl_p311e/limx_wl_p311e.glb",
+      "upstreamPath": "objects/limx_wl_p311e/limx_wl_p311e.glb",
+      "bytes": 3082960,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "5363fd913f274b6df9845e49809a1ff84cea7412854986d26b4611c8781c52dd",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/limx_wl_p311e.txt"
+    },
+    {
+      "id": "open_duck_mini_v2",
+      "title": "Open Duck Mini v2",
+      "kind": "biped",
+      "license": "Apache-2.0",
+      "authors": "Apirrone / Hugging Face",
+      "triangles": 725824,
+      "dimensions_m": [
+        0.246,
+        0.518,
+        0.255
+      ],
+      "dof": 16,
+      "repo": "Open_Duck_Mini",
+      "urdf": "mini_bdx/robots/open_duck_mini_v2/robot.urdf",
+      "path": "robots/codepawl-open-robots/open_duck_mini_v2/open_duck_mini_v2.glb",
+      "upstreamPath": "objects/open_duck_mini_v2/open_duck_mini_v2.glb",
+      "bytes": 10788648,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "14083cc4cfb2db00727f2fb867dd6508806d2e070d71c96ca0a1dd8d4ff9f9b5",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/open_duck_mini_v2.txt"
+    },
+    {
+      "id": "openarm_v2",
+      "title": "Enactic OpenArm v2",
+      "kind": "dual arm",
+      "license": "Apache-2.0",
+      "authors": "Enactic",
+      "triangles": 145944,
+      "dimensions_m": [
+        0.41,
+        0.836,
+        0.25
+      ],
+      "dof": 18,
+      "repo": "openarm_description",
+      "urdf": "assets/robot/openarm_v2.0/urdf/example/v2.urdf",
+      "path": "robots/codepawl-open-robots/openarm_v2/openarm_v2.glb",
+      "upstreamPath": "objects/openarm_v2/openarm_v2.glb",
+      "bytes": 2412284,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "9cf9982ff273f5ca10d55a5bfcc52da3cdf552136cb7c0ca9239ca5da87080c1",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/openarm_v2.txt"
+    },
+    {
+      "id": "robotis_omy_f3m",
+      "title": "ROBOTIS OMY-F3M",
+      "kind": "arm",
+      "license": "Apache-2.0",
+      "authors": "ROBOTIS",
+      "triangles": 146840,
+      "dimensions_m": [
+        0.447,
+        0.858,
+        0.17
+      ],
+      "dof": 10,
+      "repo": "open_manipulator",
+      "urdf": "open_manipulator_description/urdf/omy_f3m/omy_f3m.urdf",
+      "path": "robots/codepawl-open-robots/robotis_omy_f3m/robotis_omy_f3m.glb",
+      "upstreamPath": "objects/robotis_omy_f3m/robotis_omy_f3m.glb",
+      "bytes": 2833040,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "2781887bfec418b94d253fbdeb20400d046a422be942de5a5378c3f6bdc8119d",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/robotis_omy_f3m.txt"
+    },
+    {
+      "id": "robotis_omy_l100",
+      "title": "ROBOTIS OMY-L100",
+      "kind": "arm",
+      "license": "Apache-2.0",
+      "authors": "ROBOTIS",
+      "triangles": 81522,
+      "dimensions_m": [
+        0.281,
+        0.641,
+        0.25
+      ],
+      "dof": 7,
+      "repo": "open_manipulator",
+      "urdf": "open_manipulator_description/urdf/omy_l100/omy_l100.urdf",
+      "path": "robots/codepawl-open-robots/robotis_omy_l100/robotis_omy_l100.glb",
+      "upstreamPath": "objects/robotis_omy_l100/robotis_omy_l100.glb",
+      "bytes": 1633752,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "7dc3aaca22eacfa67b3ea370ba973aaf58699fa2dc1aec4ca9ec650e35a22a6f",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/robotis_omy_l100.txt"
+    },
+    {
+      "id": "so_arm_102",
+      "title": "SO-ARM102",
+      "kind": "arm",
+      "license": "Apache-2.0",
+      "authors": "Robonine",
+      "triangles": 62061,
+      "dimensions_m": [
+        0.16,
+        0.331,
+        0.428
+      ],
+      "dof": 7,
+      "repo": "SO-ARM-102",
+      "urdf": "simulation/urdf/so_arm_102.urdf",
+      "path": "robots/codepawl-open-robots/so_arm_102/so_arm_102.glb",
+      "upstreamPath": "objects/so_arm_102/so_arm_102.glb",
+      "bytes": 1115392,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "44f748e6f4df70d06572a7ef129808e29be9d350b96aa1fad567617a7f324d69",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/so_arm_102.txt"
+    },
+    {
+      "id": "unitree_a2",
+      "title": "Unitree A2",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 139581,
+      "dimensions_m": [
+        0.458,
+        0.712,
+        0.715
+      ],
+      "dof": 12,
+      "repo": "unitree_ros",
+      "urdf": "robots/a2_description/urdf/a2.urdf",
+      "path": "robots/codepawl-open-robots/unitree_a2/unitree_a2.glb",
+      "upstreamPath": "objects/unitree_a2/unitree_a2.glb",
+      "bytes": 2160340,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "eab5eed7f5f201260bdd2deac8c33bb1896740c35ede10818c81b83de6dd57c7",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_a2.txt"
+    },
+    {
+      "id": "unitree_as2w",
+      "title": "Unitree AS2-W",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 135151,
+      "dimensions_m": [
+        0.492,
+        0.645,
+        0.632
+      ],
+      "dof": 16,
+      "repo": "unitree_ros",
+      "urdf": "robots/as2w_description/as2w.urdf",
+      "path": "robots/codepawl-open-robots/unitree_as2w/unitree_as2w.glb",
+      "upstreamPath": "objects/unitree_as2w/unitree_as2w.glb",
+      "bytes": 3021168,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "be8b84f17681508cc7b4444d33679ce4b72aa19e5a08e614435fae0ac472223a",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_as2w.txt"
+    },
+    {
+      "id": "unitree_b2",
+      "title": "Unitree B2",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 132852,
+      "dimensions_m": [
+        0.459,
+        0.978,
+        0.854
+      ],
+      "dof": 12,
+      "repo": "unitree_ros",
+      "urdf": "robots/b2_description/urdf/b2_description.urdf",
+      "path": "robots/codepawl-open-robots/unitree_b2/unitree_b2.glb",
+      "upstreamPath": "objects/unitree_b2/unitree_b2.glb",
+      "bytes": 1551728,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "5c86ff3f88f2d86084e8068f12cd9477006b00208479bb949662352cbf2ac54d",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_b2.txt"
+    },
+    {
+      "id": "unitree_b2w",
+      "title": "Unitree B2-W",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 152899,
+      "dimensions_m": [
+        0.524,
+        1.057,
+        0.89
+      ],
+      "dof": 16,
+      "repo": "unitree_ros",
+      "urdf": "robots/b2w_description/urdf/b2w_description.urdf",
+      "path": "robots/codepawl-open-robots/unitree_b2w/unitree_b2w.glb",
+      "upstreamPath": "objects/unitree_b2w/unitree_b2w.glb",
+      "bytes": 1883908,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "9ba61978186bb340aa6c87d36337997f9743f4b9cad07875a56e1a605981c366",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_b2w.txt"
+    },
+    {
+      "id": "unitree_go2w",
+      "title": "Unitree Go2-W",
+      "kind": "quadruped",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 138870,
+      "dimensions_m": [
+        0.432,
+        0.614,
+        0.611
+      ],
+      "dof": 16,
+      "repo": "unitree_ros",
+      "urdf": "robots/go2w_description/urdf/go2w_description.urdf",
+      "path": "robots/codepawl-open-robots/unitree_go2w/unitree_go2w.glb",
+      "upstreamPath": "objects/unitree_go2w/unitree_go2w.glb",
+      "bytes": 2084728,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "a8dc29680c57a4dfea66496774fb9a589d69580ff0f2a6ddd455068fb6359de7",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_go2w.txt"
+    },
+    {
+      "id": "unitree_h1_2",
+      "title": "Unitree H1-2",
+      "kind": "humanoid",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 181258,
+      "dimensions_m": [
+        0.511,
+        1.788,
+        0.592
+      ],
+      "dof": 51,
+      "repo": "unitree_ros",
+      "urdf": "robots/h1_2_description/h1_2.urdf",
+      "path": "robots/codepawl-open-robots/unitree_h1_2/unitree_h1_2.glb",
+      "upstreamPath": "objects/unitree_h1_2/unitree_h1_2.glb",
+      "bytes": 3747308,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "050ac8c559571cc975b4cccbfbfde0bed7ecdc0320daabcd87f1bf41e824b12a",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_h1_2.txt"
+    },
+    {
+      "id": "unitree_h2",
+      "title": "Unitree H2",
+      "kind": "humanoid",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 139647,
+      "dimensions_m": [
+        0.447,
+        1.832,
+        0.561
+      ],
+      "dof": 31,
+      "repo": "unitree_ros",
+      "urdf": "robots/h2_description/H2.urdf",
+      "path": "robots/codepawl-open-robots/unitree_h2/unitree_h2.glb",
+      "upstreamPath": "objects/unitree_h2/unitree_h2.glb",
+      "bytes": 2396052,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "24b70b274fb734b2ccca9ede10d027a9e85e48e901e0cd5cfa8ed290dd1eaee0",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_h2.txt"
+    },
+    {
+      "id": "unitree_r1",
+      "title": "Unitree R1",
+      "kind": "humanoid",
+      "license": "BSD-3-Clause",
+      "authors": "2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "triangles": 145250,
+      "dimensions_m": [
+        0.363,
+        1.231,
+        0.369
+      ],
+      "dof": 26,
+      "repo": "unitree_ros",
+      "urdf": "robots/r1_description/R1.urdf",
+      "path": "robots/codepawl-open-robots/unitree_r1/unitree_r1.glb",
+      "upstreamPath": "objects/unitree_r1/unitree_r1.glb",
+      "bytes": 2644568,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "374929c747f395961b6c5037b49deb4a9557de7ee625af01d66a59755055b2e6",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/unitree_r1.txt"
+    },
+    {
+      "id": "upkie",
+      "title": "Upkie Wheeled Biped",
+      "kind": "biped",
+      "license": "Apache-2.0",
+      "authors": "Upkie",
+      "triangles": 145726,
+      "dimensions_m": [
+        0.514,
+        0.622,
+        0.13
+      ],
+      "dof": 6,
+      "repo": "upkie_description",
+      "urdf": "urdf/upkie.urdf",
+      "path": "robots/codepawl-open-robots/upkie/upkie.glb",
+      "upstreamPath": "objects/upkie/upkie.glb",
+      "bytes": 1441920,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "sha256": "7425a02570537f5a785d4dba22be2c39961f93e976043cf8ee8a31bbba32a494",
+      "licenseFile": "licenses/codepawl-open-robots/licenses/upkie.txt"
+    }
+  ]
+}
